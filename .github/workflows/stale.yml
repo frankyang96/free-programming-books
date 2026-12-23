@@ -1,7 +1,5 @@
 name: 'Stale handler'
 on:
-  schedule:
-    - cron: '0 0 * * *' # Run every day at midnight
   workflow_dispatch:
     inputs:
       debug-only:
